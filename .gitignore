@@ -1,0 +1,8 @@
+sim/out/
+build/
+*.vvp
+*.vcd
+.Xil/
+*.jou
+*.log
+.DS_Store
